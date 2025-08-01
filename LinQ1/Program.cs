@@ -509,7 +509,10 @@ namespace LinQ1
 
             #region Let&Into
 
+            #region Sequence
             //List<string> MyList = new List<string>() { "Essam", "Alaa", "Omar", "kassab" };
+
+            #endregion
 
             #region Into
             //var r = from res in MyList
